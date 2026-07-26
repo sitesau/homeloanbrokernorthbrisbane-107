@@ -1,0 +1,18 @@
+{
+  "wheel_id": 132,
+  "structure": "umbrella",
+  "slug": "homeloanbrokernorthbrisbane-107",
+  "project": "home-loan-brokers-brisbane-comparison-h-107",
+  "parent_t1_ref": "homeloanbrokernorthbrisbane-001",
+  "node_role": "feeder",
+  "money_target": "homeloanbrokernorthbrisbane.com.au",
+  "primary_kw": "home loan brokers brisbane comparison",
+  "intended_url": "https://sites-26.gitlab.io/home-loan-brokers-brisbane-comparison-h-107/",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/home-loan-brokers-brisbane-h-152/",
+      "anchor": "home loan brokers brisbane",
+      "rel": "follow"
+    }
+  ]
+}
